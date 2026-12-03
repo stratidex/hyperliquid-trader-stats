@@ -4,20 +4,20 @@ How many Hyperliquid traders make money? Aggregate statistics of **Hyperliquid's
 [StratiDex](https://stratidex.io/stats) — share of accounts in profit and at a loss, median ROI, and how concentrated the profits are.
 No addresses, only aggregates.
 
-## Latest figures (2026-11-26)
+## Latest figures (2026-12-03)
 
-- **62 % of active Hyperliquid traders lost money over the last 30 days** — 12,083 of 19,361 accounts that traded in that period.
-- **The top 1 % took 80 % of all profits** over the last 30 days.
-- The median active account returned **−14.8 %** over 30 days; 4.7 % doubled their money.
-- Accounts in profit made $1.47 billion together over 30 days; accounts at a loss lost $1.32 billion.
-- The leaderboard listed **46,806 accounts**; 2,275 were worth over $1 million (median account value: $155).
+- **62 % of active Hyperliquid traders lost money over the last 30 days** — 11,920 of 19,217 accounts that traded in that period.
+- **The top 1 % took 78 % of all profits** over the last 30 days.
+- The median active account returned **−14.3 %** over 30 days; 5.3 % doubled their money.
+- Accounts in profit made $1.38 billion together over 30 days; accounts at a loss lost $1.19 billion.
+- The leaderboard listed **47,085 accounts**; 2,252 were worth over $1 million (median account value: $141).
 
 | Period | Active accounts | In profit | At a loss | Median ROI |
 |---|---|---|---|---|
-| 24 hours | 8,127 | 64 % | 35 % | +2.0 % |
-| 7 days | 14,053 | 37 % | 56 % | −2.7 % |
-| 30 days | 19,361 | 29 % | 62 % | −14.8 % |
-| All time | 45,278 | 41 % | 57 % | −18.4 % |
+| 24 hours | 8,933 | 37 % | 57 % | −2.0 % |
+| 7 days | 12,346 | 42 % | 51 % | −0.3 % |
+| 30 days | 19,217 | 30 % | 62 % | −14.3 % |
+| All time | 45,559 | 41 % | 57 % | −19.5 % |
 
 ## Files
 
@@ -38,7 +38,7 @@ wallet that ever used the exchange.
 
 Data: [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) — free to reuse with attribution.
 
-Cite as: *StratiDex, Hyperliquid trader statistics, 2026-11-26, https://stratidex.io/stats*
+Cite as: *StratiDex, Hyperliquid trader statistics, 2026-12-03, https://stratidex.io/stats*
 
 ---
 
