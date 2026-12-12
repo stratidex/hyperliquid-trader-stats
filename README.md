@@ -4,20 +4,20 @@ How many Hyperliquid traders make money? Aggregate statistics of **Hyperliquid's
 [StratiDex](https://stratidex.io/stats) — share of accounts in profit and at a loss, median ROI, and how concentrated the profits are.
 No addresses, only aggregates.
 
-## Latest figures (2026-12-11)
+## Latest figures (2026-12-12)
 
-- **62 % of active Hyperliquid traders lost money over the last 30 days** — 12,288 of 19,913 accounts that traded in that period.
+- **62 % of active Hyperliquid traders lost money over the last 30 days** — 12,269 of 19,922 accounts that traded in that period.
 - **The top 1 % took 77 % of all profits** over the last 30 days.
-- The median active account returned **−13.9 %** over 30 days; 5.5 % doubled their money.
-- Accounts in profit made $1.26 billion together over 30 days; accounts at a loss lost $1.11 billion.
-- The leaderboard listed **47,726 accounts**; 2,206 were worth over $1 million (median account value: $113).
+- The median active account returned **−13.2 %** over 30 days; 5.5 % doubled their money.
+- Accounts in profit made $1.23 billion together over 30 days; accounts at a loss lost $1.09 billion.
+- The leaderboard listed **47,843 accounts**; 2,216 were worth over $1 million (median account value: $117).
 
 | Period | Active accounts | In profit | At a loss | Median ROI |
 |---|---|---|---|---|
-| 24 hours | 7,448 | 40 % | 55 % | −0.9 % |
-| 7 days | 14,555 | 36 % | 56 % | −2.6 % |
-| 30 days | 19,913 | 30 % | 62 % | −13.9 % |
-| All time | 46,213 | 40 % | 58 % | −21.3 % |
+| 24 hours | 6,942 | 59 % | 40 % | +0.5 % |
+| 7 days | 13,479 | 49 % | 47 % | +0.0 % |
+| 30 days | 19,922 | 30 % | 62 % | −13.2 % |
+| All time | 46,323 | 41 % | 58 % | −20.8 % |
 
 ## Files
 
@@ -38,7 +38,7 @@ wallet that ever used the exchange.
 
 Data: [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) — free to reuse with attribution.
 
-Cite as: *StratiDex, Hyperliquid trader statistics, 2026-12-11, https://stratidex.io/stats*
+Cite as: *StratiDex, Hyperliquid trader statistics, 2026-12-12, https://stratidex.io/stats*
 
 ---
 
