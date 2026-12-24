@@ -4,20 +4,20 @@ How many Hyperliquid traders make money? Aggregate statistics of **Hyperliquid's
 [StratiDex](https://stratidex.io/stats) — share of accounts in profit and at a loss, median ROI, and how concentrated the profits are.
 No addresses, only aggregates.
 
-## Latest figures (2026-12-23)
+## Latest figures (2026-12-24)
 
-- **50 % of active Hyperliquid traders lost money over the last 30 days** — 9,559 of 18,973 accounts that traded in that period.
-- **The top 1 % took 64 % of all profits** over the last 30 days.
-- The median active account returned **−0.1 %** over 30 days; 3.6 % doubled their money.
-- Accounts in profit made $0.80 billion together over 30 days; accounts at a loss lost $0.67 billion.
-- The leaderboard listed **48,591 accounts**; 2,297 were worth over $1 million (median account value: $119).
+- **50 % of active Hyperliquid traders lost money over the last 30 days** — 9,535 of 18,903 accounts that traded in that period.
+- **The top 1 % took 66 % of all profits** over the last 30 days.
+- The median active account returned **−0.1 %** over 30 days; 3.3 % doubled their money.
+- Accounts in profit made $0.83 billion together over 30 days; accounts at a loss lost $0.64 billion.
+- The leaderboard listed **48,727 accounts**; 2,329 were worth over $1 million (median account value: $125).
 
 | Period | Active accounts | In profit | At a loss | Median ROI |
 |---|---|---|---|---|
-| 24 hours | 7,954 | 62 % | 37 % | +1.4 % |
-| 7 days | 11,860 | 60 % | 38 % | +1.9 % |
-| 30 days | 18,973 | 45 % | 50 % | −0.1 % |
-| All time | 47,056 | 41 % | 57 % | −19.6 % |
+| 24 hours | 6,650 | 60 % | 39 % | +0.7 % |
+| 7 days | 11,578 | 60 % | 39 % | +1.8 % |
+| 30 days | 18,903 | 45 % | 50 % | −0.1 % |
+| All time | 47,183 | 41 % | 57 % | −19.1 % |
 
 ## Files
 
@@ -38,7 +38,11 @@ wallet that ever used the exchange.
 
 Data: [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) — free to reuse with attribution.
 
-Cite as: *StratiDex, Hyperliquid trader statistics, 2026-12-23, https://stratidex.io/stats*
+Cite as: *StratiDex, Hyperliquid trader statistics, 2026-12-24, https://stratidex.io/stats*
+
+Related data: [Hyperliquid long/short ratio of profitable traders](https://github.com/stratidex/hyperliquid-long-short-ratio) — market by market, updated daily.
+
+Related tool: [Hyperliquid liquidation price calculator](https://stratidex.github.io/hyperliquid-liquidation-calculator/) — all markets, cross or isolated margin.
 
 ---
 
